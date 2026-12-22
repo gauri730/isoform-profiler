@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isoform-profiler"
+version = "0.1.0"
+description = "CLI tool for isoform structure, splice junction classification, and differential splice usage"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib",
+]
+
+[project.scripts]
+isoform-profiler = "isoform_profiler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "--import-mode=importlib"]
