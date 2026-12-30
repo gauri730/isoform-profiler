@@ -1,0 +1,6 @@
+chr1	synth	gene	100	500	.	+	.	gene_id "GENE1"; gene_name "EXONSKIP1";
+chr1	synth	exon	100	150	.	+	.	gene_id "GENE1"; transcript_id "TX1";
+chr1	synth	exon	250	300	.	+	.	gene_id "GENE1"; transcript_id "TX1";
+chr1	synth	exon	400	500	.	+	.	gene_id "GENE1"; transcript_id "TX1";
+chr1	synth	exon	100	150	.	+	.	gene_id "GENE1"; transcript_id "TX2";
+chr1	synth	exon	400	500	.	+	.	gene_id "GENE1"; transcript_id "TX2";
