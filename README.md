@@ -36,8 +36,6 @@ Inspect a locus (add `--plot locus.png` if you want to save a diagram):
 isoform-profiler inspect data/sample_locus/sample.gtf
 ```
 
-![Sample locus](locus.png)
-
 Calculate PSI from inclusion and exclusion counts:
 
 ```bash
